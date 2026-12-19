@@ -1,0 +1,11 @@
+{
+  "branch": "iard",
+  "contracts": 1000, "premium": 210, "frequency": 8, "severity": 1800, "cover": 90, "cost": 30,
+  "inflation": 3, "lapse": 4, "mortality": 0, "surrenderBase": 0, "years": 4,
+  "reinsurance": 10, "reserveChange": 15000,
+  "assets": 650000, "equity": 20, "cash": 10, "rate": 3, "equityReturn": 6, "cashRate": 2, "duration": 6,
+  "riskMargin": 95000, "otherLiabilities": 170000, "market": 55000, "underwriting": 65000,
+  "counterparty": 12000, "operational": 12000, "mcr": 39000,
+  "bp": 100, "spread": 75, "equityShock": -20, "claimShock": 18, "capitalShock": 15,
+  "mortalityShock": 0, "lapseShock": 30
+}

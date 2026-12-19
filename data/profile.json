@@ -1,0 +1,82 @@
+{
+  "name": "NDEYE ALSSANE GADJE",
+  "title": "Actuariat · Data Science · Finance & Assurance",
+  "intro": "Diplômée d’un master en sciences des données, j’ai effectué deux ans d’alternance chez Crédit Agricole Assurances. Je poursuis aujourd’hui ma formation en actuariat au Cnam et je recherche un CDI en actuariat, en data science ou en développement informatique.",
+  "photo": "",
+  "email": "gadjialoumatou02@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/ndeye-alssane-gadje",
+  "github": "https://github.com/gadialoumatou02",
+  "education": [
+    [
+      "2026–2027",
+      "Technicien en actuariat",
+      "Cnam Paris · Formation en cours"
+    ],
+    [
+      "2024–2026",
+      "Master Sciences des données – SIME",
+      "Université de Rouen Normandie"
+    ],
+    [
+      "2023–2024",
+      "Licence Informatique · Sciences des données",
+      "Université de Rouen Normandie"
+    ],
+    [
+      "2022–2023",
+      "Cycle ingénieur · Sciences du numérique",
+      "ISEP · Institut supérieur d’électronique de Paris"
+    ],
+    [
+      "2020–2022",
+      "Classe préparatoire scientifique · PCSI puis PSI",
+      "Lycée Aristide Briand · Évreux, Normandie"
+    ],
+    [
+      "2020",
+      "Baccalauréat scientifique",
+      "Sénégal"
+    ]
+  ],
+  "objectives": [
+    [
+      "Recherche d’un CDI",
+      "Je recherche un CDI en actuariat, en data science appliquée à l’assurance ou en gestion des risques."
+    ],
+    [
+      "Projet de formation pour 2027",
+      "Poursuivre en M2 Actuariat en alternance."
+    ]
+  ],
+  "aboutIntro": "Formée aux sciences des données, j’ai appliqué ces méthodes à l’assurance lors de mon alternance chez Crédit Agricole Assurances. Je poursuis aujourd’hui ma formation en actuariat au Cnam.",
+  "softSkills": [
+    {
+      "title": "Rigueur et recul critique",
+      "description": "Je vérifie la cohérence des résultats, j’examine les hypothèses et je synthétise les écarts qui méritent une investigation",
+      "items": [
+        "Rigueur méthodologique",
+        "Esprit d’analyse et de synthèse",
+        "Esprit critique"
+      ]
+    },
+    {
+      "title": "Écoute et restitution",
+      "description": "J’échange avec les utilisateurs pour comprendre leurs besoins et je restitue les résultats dans un format adapté à leur usage",
+      "items": [
+        "Écoute",
+        "Pédagogie",
+        "Travail en équipe"
+      ]
+    },
+    {
+      "title": "Autonomie et initiative",
+      "description": "J’explore de nouvelles méthodes et je propose des améliorations concrètes, comme l’automatisation de traitements manuels",
+      "items": [
+        "Autonomie",
+        "Curiosité",
+        "Adaptabilité",
+        "Force de proposition"
+      ]
+    }
+  ]
+}

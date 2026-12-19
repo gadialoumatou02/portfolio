@@ -1,0 +1,62 @@
+{
+  "cvs": [
+    {
+      "title": "CV Actuariat et Assurance",
+      "description": "Modélisation actuarielle, Solvabilité II et analyse des risques",
+      "url": "assets/cv/cv-actuariat.pdf",
+      "updated": ""
+    },
+    {
+      "title": "CV Data Scientist",
+      "description": "Analyse statistique et modélisation prédictive",
+      "url": "",
+      "updated": ""
+    },
+    {
+      "title": "CV Finance et Gestion des risques",
+      "description": "Finance, assurance et pilotage des risques",
+      "url": "",
+      "updated": ""
+    },
+    {
+      "title": "CV général",
+      "description": "Parcours et expériences professionnelles",
+      "url": "assets/cv/cv-general.pdf",
+      "updated": ""
+    }
+  ],
+  "videos": [
+    {
+      "title": "Présentation générale",
+      "description": "",
+      "duration": "",
+      "thumbnail": "",
+      "url": "",
+      "transcript": ""
+    },
+    {
+      "title": "Présentation Actuariat",
+      "description": "",
+      "duration": "",
+      "thumbnail": "",
+      "url": "",
+      "transcript": ""
+    },
+    {
+      "title": "Présentation Data Science",
+      "description": "",
+      "duration": "",
+      "thumbnail": "",
+      "url": "",
+      "transcript": ""
+    },
+    {
+      "title": "Présentation des projets et engagements",
+      "description": "",
+      "duration": "",
+      "thumbnail": "",
+      "url": "",
+      "transcript": ""
+    }
+  ]
+}

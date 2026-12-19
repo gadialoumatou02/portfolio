@@ -1,0 +1,59 @@
+[
+  {
+    "title": "Actuariat et assurance",
+    "items": [
+      "Assurance vie ",
+      "Solvabilité II ",
+      "SCR, BSCR, Best Estimate et fonds propres ",
+      "Analyse des risques ",
+      "Modélisation actuarielle ",
+      "Gestion actif-passif (ALM) "
+    ]
+  },
+  {
+    "title": "Data Science et intelligence artificielle",
+    "items": [
+      "Analyse statistique ",
+      "Machine Learning ",
+      "Modélisation prédictive ",
+      "Visualisation de données ",
+      "Intelligence artificielle générative ",
+      "LLM et RAG"
+    ]
+  },
+  {
+    "title": "Informatique",
+    "items": [
+      "Python ",
+      "SQL ",
+      "R ",
+      "SAS ",
+      "VBA ",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Angular",
+      "Git et GitHub"
+    ]
+  },
+  {
+    "title": "Business Intelligence",
+    "items": [
+      "Power BI ",
+      "Excel ",
+      "QlikView ",
+      "Tableaux de bord ",
+      "Automatisation des traitements"
+    ]
+  },
+  {
+    "title": "Gestion de projets",
+    "items": [
+      "Analyse des besoins ",
+      "Rédaction de cahiers des charges ",
+      "Organisation et coordination ",
+      "Documentation ",
+      "Conception de solutions numériques"
+    ]
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "period": "2024–2026",
+    "title": "Actuaire modélisation",
+    "company": "Crédit Agricole Assurances · Direction de la Gestion Financière",
+    "missions": [
+      "Conception et validation d’une maquette de second regard Solvabilité II pour rapprocher les résultats et suivre les écarts entre arrêtés.",
+      "Étude comparative de modèles de Machine Learning pour la prédiction du Best Estimate et de la Value In Force.",
+      "Développement de PRIIPs DataFlow pour préparer et standardiser les données d’entrée des modèles PRIIPs."
+    ],
+    "skills": "Pilotage prudentiel, contrôle de cohérence, validation de modèles",
+    "tools": "Python, Excel, VBA",
+    "result": "Maquette de contrôle validée sur les fonctions testées, comparaison critique des approches prédictives et automatisation de la préparation des données PRIIPs."
+  },
+  {
+    "period": "Avril–août 2024",
+    "title": "Actuaire vente",
+    "company": "Crédit Agricole Assurances · Direction de l’actuariat",
+    "missions": [
+      "Comparaison d’outils d’analyse et de visualisation.",
+      "Prototypage sur des données assurantielles."
+    ],
+    "skills": "Analyse, visualisation, restitution",
+    "tools": "Python, SAS, Power BI, QlikView, R",
+    "result": "Recommandations adaptées aux besoins métiers."
+  }
+]
